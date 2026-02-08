@@ -1,0 +1,6 @@
+
+{
+  "name": "ResumeSense",
+  "description": "A fresher-first resume analyzer that provides structured, actionable feedback using Gemini AI to help tech students and junior developers optimize their resumes for ATS and hiring managers.",
+  "requestFramePermissions": []
+}
